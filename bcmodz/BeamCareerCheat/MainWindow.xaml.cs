@@ -25,7 +25,7 @@ namespace BeamCareerCheat
     public partial class MainWindow : Window
     {
         private readonly PaletteHelper paletteHelper = new PaletteHelper();
-        private const string version = "1.1";
+        private const string version = "1.2";
         public MainWindow()
         {
             InitializeComponent();

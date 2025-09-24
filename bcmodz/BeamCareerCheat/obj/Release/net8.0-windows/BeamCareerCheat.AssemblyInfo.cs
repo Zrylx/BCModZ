@@ -13,8 +13,8 @@ using System.Reflection;
 
 [assembly: System.Reflection.AssemblyCompanyAttribute("BCModZ")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
-[assembly: System.Reflection.AssemblyFileVersionAttribute("1.1")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e0c5fb5ac3bd71aefb2c455367174ba45afaf43a")]
+[assembly: System.Reflection.AssemblyFileVersionAttribute("1.2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b852801cc6705bc8b8affec6f755043ed0227378")]
 [assembly: System.Reflection.AssemblyProductAttribute("BCModZ")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BCModZ")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.1.0.0")]

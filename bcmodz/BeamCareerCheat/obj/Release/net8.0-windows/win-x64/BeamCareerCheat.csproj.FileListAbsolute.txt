@@ -728,7 +728,6 @@ C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\hostfxr.dll
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\hostpolicy.dll
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\mscordaccore.dll
-C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\mscordaccore_amd64_amd64_8.0.1124.51707.dll
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\mscordbi.dll
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\mscorrc.dll
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\msquic.dll
@@ -979,3 +978,4 @@ C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\obj\Release\net8.0
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\obj\Release\net8.0-windows\win-x64\BeamCare.78C6B6C5.Up2Date
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\obj\Release\net8.0-windows\win-x64\BeamCareerCheat.genruntimeconfig.cache
 C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\obj\Release\net8.0-windows\win-x64\ref\BCModZ.dll
+C:\Users\olive\Documents\GitHub\BCModZ\bcmodz\BeamCareerCheat\bin\Release\net8.0-windows\win-x64\mscordaccore_amd64_amd64_8.0.2025.41914.dll

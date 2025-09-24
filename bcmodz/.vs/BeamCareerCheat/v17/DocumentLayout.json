@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{269C359B-1F53-46EF-8F35-E33B2E47752D}|BeamCareerCheat\\BeamCareerCheat.csproj|c:\\users\\olive\\documents\\github\\bcmodz\\bcmodz\\beamcareercheat\\careerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{269C359B-1F53-46EF-8F35-E33B2E47752D}|BeamCareerCheat\\BeamCareerCheat.csproj|solutionrelative:beamcareercheat\\careerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{269C359B-1F53-46EF-8F35-E33B2E47752D}|BeamCareerCheat\\BeamCareerCheat.csproj|c:\\users\\olive\\documents\\github\\bcmodz\\bcmodz\\beamcareercheat\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{269C359B-1F53-46EF-8F35-E33B2E47752D}|BeamCareerCheat\\BeamCareerCheat.csproj|solutionrelative:beamcareercheat\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -25,11 +29,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "careerProfile.cs",
+              "DocumentMoniker": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\careerProfile.cs",
+              "RelativeDocumentMoniker": "BeamCareerCheat\\careerProfile.cs",
+              "ToolTip": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\careerProfile.cs",
+              "RelativeToolTip": "BeamCareerCheat\\careerProfile.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEYAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T23:55:33.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Microsoft.WinFX.targets",
               "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.100\\Sdks\\Microsoft.NET.Sdk.WindowsDesktop\\targets\\Microsoft.WinFX.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.100\\Sdks\\Microsoft.NET.Sdk.WindowsDesktop\\targets\\Microsoft.WinFX.targets",
@@ -37,43 +54,40 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.100\\Sdks\\Microsoft.NET.Sdk.WindowsDesktop\\targets\\Microsoft.WinFX.targets",
               "ViewState": "AgIAALcAAAAAAAAAAAAqwNIAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-04-04T11:30:46.803Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-04-04T11:30:46.803Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "BeamCareerCheat",
+              "DocumentIndex": 2,
+              "Title": "BeamCareerCheat.csproj",
               "DocumentMoniker": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\BeamCareerCheat.csproj",
               "RelativeDocumentMoniker": "BeamCareerCheat\\BeamCareerCheat.csproj",
               "ToolTip": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\BeamCareerCheat.csproj",
               "RelativeToolTip": "BeamCareerCheat\\BeamCareerCheat.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-04-04T11:30:28.039Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-04-04T11:30:28.039Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\MainWindow.xaml",
               "RelativeDocumentMoniker": "BeamCareerCheat\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\MainWindow.xaml",
               "RelativeToolTip": "BeamCareerCheat\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-04-04T10:49:38.393Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-04-04T10:49:38.393Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "BeamCareerCheat\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\olive\\Documents\\GitHub\\BCModZ\\bcmodz\\BeamCareerCheat\\MainWindow.xaml.cs",
               "RelativeToolTip": "BeamCareerCheat\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAMIAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAAAM8AAABNAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-04-04T10:49:12.02Z",
               "EditorCaption": ""

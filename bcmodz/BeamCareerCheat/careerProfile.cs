@@ -35,7 +35,7 @@ namespace BeamCareerCheat
             await Task.Run(() => 
             {
                 string appDataPath = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-                string basePath = Path.Combine(appDataPath, "BeamNG.drive");
+                string basePath = Path.Combine(appDataPath, "BeamNG");
 
                 // check if base directory exists
                 if (!Directory.Exists(basePath)) 
@@ -49,8 +49,11 @@ namespace BeamCareerCheat
                     return;
                 }
 
-                // find the highest version folder (0.30 or above)
-                string? highestVersionPath = Directory.GetDirectories(basePath)
+                // UPDATE: as of BeamNG.drive 0.37, the "0.xx" version folders are no longer used and just uses "current"
+                // so this code is no longer necessary, but I'll leave it here in case as I don't know how the structure
+                // will change in the next update
+
+                /*string? highestVersionPath = Directory.GetDirectories(basePath)
                 .Where(dir => Path.GetFileName(dir).StartsWith("0.")
                     && double.TryParse(Path.GetFileName(dir).Substring(2), out double version)
                     && version >= 30)
@@ -65,10 +68,10 @@ namespace BeamCareerCheat
                         errorBox.sendMSB();
                     });
                     return;
-                }
+                }*/
 
                 // construct the full path to the saves directory
-                string profilesPath = Path.Combine(highestVersionPath, "settings", "cloud", "saves");
+                string profilesPath = Path.Combine(basePath, "BeamNG.drive", "current", "settings", "cloud", "saves");
 
                 if (Directory.Exists(profilesPath))
                 {
@@ -146,7 +149,7 @@ namespace BeamCareerCheat
                 {
                     mw.Dispatcher.Invoke(() =>
                     {
-                        logger.log("Saves directory not found in the selected version folder.");
+                        logger.log($"{profilesPath} could not be found.");
                         MessageBox.Show("An error occured locating user data folder, please ensure you have started and played career mode first.", 
                             "BCModZ", MessageBoxButton.OK, MessageBoxImage.Error);
                         logger.log("MSB: An error occured locating user data folder, please ensure you have started and played career mode first.");
